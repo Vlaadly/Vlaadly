@@ -1,4 +1,4 @@
 # Обучение в Нетологии
 Меня зовут Влад, Мне 26 лет, изучаю GitHub
 Живу в Москве
-![Фото](blob:https://web.telegram.org/37a6f063-759f-4c1a-a9db-c62377d2cb2c)
+<a href="https://ibb.co/ynVTLjRL"><img src="https://i.ibb.co/KjmZCvGC/image.jpg" alt="image" border="0"></a>
